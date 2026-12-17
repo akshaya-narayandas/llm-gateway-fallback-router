@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-gateway-fallback-router"
+version = "0.1.0"
+description = "LLM gateway with provider fallback, token-bucket rate limiting, and simulated cost tracking over mock providers (no real LLM API calls)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["llm_gateway"]
